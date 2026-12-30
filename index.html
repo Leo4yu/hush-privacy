@@ -18,18 +18,20 @@
     <div class="container">
         <h1>Hush</h1>
         <span class="badge">18+ Anonymous Matchmaking & Chat</span>
-        <p><strong>Effective Date:</strong> December 15, 2026</p>
+        <p><strong>Effective Date:</strong> December 30, 2026</p>
 
         <h2>1. Overview & Anonymity</h2>
-        <p>Hush is an anonymous 1-on-1 chat and matchmaking application ("Hush", "we", or "us"). We prioritize your privacy above all else. No account registration, phone numbers, email addresses, or social media logins are required to access or use the app.</p>
+        <p>Hush is an anonymous 1-on-1 chat and matchmaking application ("Hush", "we", or "us"). We prioritize your privacy above all else. No account registration, phone numbers, email addresses, or social media logins are required to access or use random anonymous chat.</p>
 
         <h2>2. Data Collection, Usage & Retention</h2>
         <ul>
-            <li><strong>No Account Required:</strong> You connect anonymously by choosing a gender, age group, and match preference.</li>
+            <li><strong>No Account Required for Random Chat:</strong> You connect anonymously by choosing a gender, age group, and match preference.</li>
             <li><strong>Anonymous Session Identifier:</strong> A randomly generated local identifier is stored on your device solely to coordinate active matchmaking queues, ratings, safety blocks, and abuse prevention. It is not linked to your real identity.</li>
+            <li><strong>Optional Google Sign-In (Friends &amp; Hush ID):</strong> If you choose to use the Friends feature, you may optionally sign in with Google (via Firebase Authentication) to receive a permanent anonymous <strong>Hush ID</strong> (<code>HUSH-XXXXXX</code>) and save your mutual friend list and optional friend-only nickname in Cloud Firestore. Your email address and real name are never shared with other users or stored in Firestore, and your nickname is never shown in anonymous random chats.</li>
             <li><strong>Ephemeral Chat & View-Once Media:</strong> Messages and view-once photos are transmitted over encrypted TLS/SSL connections and are not stored permanently on our servers after a chat session ends.</li>
             <li><strong>Screenshot Protection:</strong> Hush enforces hardware-level screenshot and screen recording protection (<code>FLAG_SECURE</code>) inside active chat sessions.</li>
-            <li><strong>Data Deletion:</strong> Because no personal account or chat archive is kept, uninstalling Hush or clearing app data immediately erases your local anonymous identifier and preferences.</li>
+            <li><strong>Analytics &amp; Push Notifications:</strong> Hush uses Firebase Analytics to collect anonymous usage events, diagnostics, and approximate location (derived from IP) to improve stability and matching. If you allow notifications, Firebase Cloud Messaging (FCM) is used solely to send optional chat reminders and updates.</li>
+            <li><strong>Data &amp; Account Deletion:</strong> Random-chat users can erase local data anytime by uninstalling Hush or clearing app data. If you signed in with Google for Friends, you can remove friends in-app, sign out, or email <a href="mailto:leosonstudio@gmail.com">leosonstudio@gmail.com</a> to request full deletion of your Hush ID, friend list, and Firebase Authentication record.</li>
         </ul>
 
         <h2>3. Age Requirement (18+)</h2>
